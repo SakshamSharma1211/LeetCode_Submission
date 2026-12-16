@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
@@ -53,4 +54,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
