@@ -58,4 +58,20 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0238-product-of-array-except-self) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
