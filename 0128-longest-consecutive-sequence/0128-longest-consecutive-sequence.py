@@ -1,11 +1,18 @@
 class Solution:
     def longestConsecutive(self, nums: list[int]) -> int:
-        numSet= set(nums)
+        if not nums:
+            return 0
+
+        num_set = set(nums)
         longest = 0
-        for n in numSet:
-            if (n - 1) not in numSet:
-                length = 0 
-                while(n + length) in numSet:
-                    length +=1
-                    longest = max(length,longest)
+
+        for n in num_set:
+            if n - 1 not in num_set:
+                curr = n + 1
+                while curr in num_set:
+                    curr += 1
+                streak = curr - n
+                if streak > longest:
+                    longest = streak
+
         return longest
