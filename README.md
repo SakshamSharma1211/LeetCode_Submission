@@ -33,10 +33,12 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0283-move-zeroes) |
 ## Divide and Conquer
 |  |
