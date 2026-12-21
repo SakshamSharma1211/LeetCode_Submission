@@ -10,6 +10,7 @@
 | [0036-valid-sudoku](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0049-group-anagrams) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0217-contains-duplicate) |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0042-trapping-rain-water) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
