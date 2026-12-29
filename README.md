@@ -44,6 +44,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0125-valid-palindrome) |
@@ -122,6 +123,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -147,4 +149,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0239-sliding-window-maximum) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SakshamSharma1211/LeetCode_Submission/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
